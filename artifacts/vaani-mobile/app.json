@@ -16,8 +16,8 @@
     },
     "ios": {
       "supportsTablet": false,
-      "bundleIdentifier": "app.replit.vaani",
-      "buildNumber": "8",
+      "bundleIdentifier": "com.yourvoicefirst.vaani",
+      "buildNumber": "1",
       "config": {
         "usesNonExemptEncryption": false
       },

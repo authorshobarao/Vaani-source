@@ -8,7 +8,7 @@
 - [Expo artifact workflow name](expo-workflow-name.md) — restart name is `artifacts/<slug>: <service name from artifact.toml>`, not always `web`.
 - [Vaani mic dictation fallback](vaani-dictation-fallback.md) — native speech module absent in Expo Go/web; dictation needs the expo-audio + /api/transcribe fallback path.
 - [Vaani voice dictation](vaani-voice-dictation.md) — expo-speech-recognition, one shared native recognizer + many MicButtons; gate with a module-level owner token, owner-only stop(). Needs EAS build to test.
-- [Vaani App Store submission](vaani-appstore-submission.md) — 4 perms (mic/speech/camera/photos) via config plugins; verify with `expo config --type introspect`; bundle id app.replit.vaani (confirmed, ascAppId 6787778755); privacy policy + 6.7" screenshots needed in App Store Connect.
+- [Vaani App Store submission](vaani-appstore-submission.md) — 4 perms (mic/speech/camera/photos) via config plugins; verify with `expo config --type introspect`; bundle id com.yourvoicefirst.vaani (old app.replit.vaani app deleted; new App Store record); privacy policy + 6.7" screenshots needed in App Store Connect.
 - [Pin Expo native modules to SDK dist-tags](expo-sdk-dist-tags.md) — `^` on expo-speech-recognition pulled a next-SDK major → native launch crash / App Store rejection; use the sdk-NN dist-tag version.
 - [Unbounded @babel/core override breaks Expo](babel-core-override-expo.md) — cap workspace babel/core override at `<8`; refresh_all_logs after restart (logs are stale snapshots).
 - [pnpm phantom deps in Expo](pnpm-phantom-deps-expo.md) — react-native-worklets requires undeclared @babel/generator/traverse/types; fix via packageExtensions in pnpm-workspace.yaml, not manual installs.

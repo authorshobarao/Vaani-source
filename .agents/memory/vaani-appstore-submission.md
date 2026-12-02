@@ -16,7 +16,7 @@ Android permission audits must examine dependency manifests as well as Expo intr
 **How to apply:** Treat app.json's permission list as incomplete. Do not certify permission minimization or remove permissions without checking the actual native feature and supported Android versions.
 
 Decisions made:
-- Bundle identifier / Android package: `app.replit.vaani` — confirmed from the existing App Store Connect record (already in TestFlight). Never change it.
+- Identifiers (changed 2 Dec 2026): Android package and iOS bundle ID are both `com.yourvoicefirst.vaani`, published under Your Voice First's own developer accounts. The old iOS app (`app.replit.vaani`, App Store ID 6787778755) belonged to another developer's account and was deleted; do not reuse those identifiers. Do not change `com.yourvoicefirst.vaani` once a store release exists.
 - `ios.config.usesNonExemptEncryption: false` set to skip the export-compliance question (app only uses standard HTTPS).
 - `eas.json` uses `appVersionSource: "remote"` + `autoIncrement` on production so EAS manages build numbers.
 
